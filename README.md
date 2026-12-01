@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Smart Mess: ML-Based Food Demand Prediction and Waste-Aware Meal Planning
 
 Predict how many meals a hostel mess should expect for each meal slot, then convert the prediction into a
@@ -192,4 +192,4 @@ capped at the hostel capacity.
   `meals_prepared_imputed`); those rows are excluded from the comparison with the kitchen in notebook 05.
 =======
 
->>>>>>> 5326f05ac619b34808353a636418a7def5ab0564
+
