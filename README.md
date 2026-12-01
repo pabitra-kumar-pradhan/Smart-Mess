@@ -6,13 +6,6 @@ preparation recommendation that balances food waste against shortage.
 
 **Institute:** Silicon Institute of Technology | **Course:** Machine Learning (class project)
 
-## Team
-
-| Name | Sic | Roll No. |
-|---|---|
-| Pabitra Kumar Pradhan | 24BCSH28 | 15 |
-| Deeptesh Muduli | 24BCSF81 | 33 |
-
 **Instructor:** Likhit Nayak
 
 ---
