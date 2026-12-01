@@ -1,0 +1,10 @@
+,value
+rows,108961.0
+mean_demand,230.482
+median_demand,212.0
+shortage_pct,23.305
+surplus_pct,75.624
+total_waste_tonnes,1972.321
+mean_prepared_over_demand,1.549
+corr_demand_avg7,0.876
+corr_demand_registered,0.635

@@ -1,0 +1,34 @@
+column,description,role,known_before_meal
+record_id,Row id,id,n/a
+date,Date of the meal (mixed formats in raw file),feature,yes
+hostel_id,Hostel code H01-H15,feature,yes
+hostel_type,Boys/Girls,feature,yes
+capacity,Seats / hostel capacity,feature,yes
+meal_type,Breakfast/Lunch/Snacks/Dinner,feature,yes
+day_of_week,Weekday name,feature,yes
+month,Month number,feature,yes
+is_weekend,1 if Sat/Sun,feature,yes
+is_holiday,1 if public holiday,feature,yes
+holiday_name,Name of holiday,feature,yes
+is_exam_period,1 during exams,feature,yes
+is_vacation,1 during semester break,feature,yes
+is_event_day,1 if fest/sports meet/guest event,feature,yes
+temperature_c,Forecast temperature in C,feature,yes (forecast)
+rainfall_mm,Forecast rainfall in mm,feature,yes (forecast)
+weather,Forecast weather category,feature,yes (forecast)
+menu_item,Dish planned for the meal,feature,yes
+menu_category,Veg/Non-Veg/Special,feature,yes
+menu_popularity,Historic popularity score of the dish (~0.7-1.35),feature,yes
+registered_students,Students registered in the hostel mess,feature,yes
+meal_opt_outs,Students who told the mess in advance they will skip the meal,feature,yes
+prev_day_consumed,Meals served for the same meal slot yesterday,feature (lag),yes
+same_meal_last_week,Meals served for the same slot 7 days ago,feature (lag),yes
+avg_last_7d,Average meals served for this slot over the previous 7 days,feature (lag),yes
+meals_prepared,How many meals the kitchen cooked (manager's decision),decision / baseline,"decision (made before the meal; not a demand predictor)"
+cost_per_meal_inr,Planned cost per meal in INR,feature,yes
+true_demand,Number of students who wanted the meal (served + turned away),TARGET,no (outcome)
+students_present,Head-count of students who came to eat,post-meal,NO - measured during meal
+meals_consumed,Meals actually SERVED = min(true_demand; meals_prepared),post-meal,NO - after meal
+meals_short,Students who found food finished = max(true_demand - meals_prepared; 0),post-meal outcome,NO - after meal
+food_wasted_kg,Food wasted (leftovers + plate waste + spoilage),post-meal outcome,NO - after meal
+mess_rating,Student rating of the meal (1-5),post-meal,NO - after meal

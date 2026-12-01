@@ -1,0 +1,30 @@
+{
+  "policy_A_same_shortage": {
+    "tau": 0.745,
+    "buffer_meals": {
+      "Breakfast|vacation=0": 14.3,
+      "Breakfast|vacation=1": 5.6,
+      "Dinner|vacation=0": 5.6,
+      "Dinner|vacation=1": 16.2,
+      "Lunch|vacation=0": 12.5,
+      "Lunch|vacation=1": 14.9,
+      "Snacks|vacation=0": 14.9,
+      "Snacks|vacation=1": 2.4
+    }
+  },
+  "policy_B_cost_optimal": {
+    "tau": 0.6666666666666666,
+    "buffer_meals": {
+      "Breakfast|vacation=0": 9.5,
+      "Breakfast|vacation=1": 1.6,
+      "Dinner|vacation=0": 3.1,
+      "Dinner|vacation=1": 11.3,
+      "Lunch|vacation=0": 9.0,
+      "Lunch|vacation=1": 9.5,
+      "Snacks|vacation=0": 9.7,
+      "Snacks|vacation=1": -0.1
+    }
+  },
+  "rule": "meals_to_cook = ceil(forecast + buffer_meals[meal_type|vacation]), capped at hostel capacity",
+  "calibrated_on": "forecast errors in 2024 (model trained on 2021-2023)"
+}
