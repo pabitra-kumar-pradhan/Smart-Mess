@@ -25,8 +25,7 @@ Smart-Mess/
 │   ├── 02_eda.ipynb
 │   ├── 03_feature_engineering.ipynb
 │   ├── 04_modeling.ipynb
-│   └── 05_waste_aware_recommendation.ipynb
-├── src/generate_dataset.py       # script that generated the synthetic dataset (seed 42)
+│   └── 05_waste_aware_recommendation.ipynb       
 ├── models/                       # saved trained model + buffer table (created by notebooks 04 and 05)
 └── reports/                      # tables created by the notebooks
     └── figures/                  # 21 figures
@@ -190,6 +189,6 @@ capped at the hostel capacity.
 - The model depends strongly on `registered_students`, vacation and opt-outs.
 - 6,001 values of `meals_prepared` were missing and were calculated or estimated during cleaning (flagged in
   `meals_prepared_imputed`); those rows are excluded from the comparison with the kitchen in notebook 05.
-=======
+
 
 
